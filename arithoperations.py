@@ -6,5 +6,10 @@ print(sum)
 sub=a-b
 print(sub)
 
+
 div=a/b
 print(div)
+
+mul=a*b
+print(mul)
+
