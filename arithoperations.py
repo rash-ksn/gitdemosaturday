@@ -1,4 +1,7 @@
 a=5
 b=3
-sum=a-b
+sum=a+b
 print(sum)
+
+sub=a-b
+print(sub)
